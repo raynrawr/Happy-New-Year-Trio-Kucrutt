@@ -2,10 +2,10 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Happy New Year</title>
 
-  <!-- jQuery (WAJIB sebelum JS) -->
+  <!-- jQuery (WAJIB sebelum JS utama) -->
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
   <!-- CSS -->
@@ -13,11 +13,8 @@
 </head>
 <body>
 
-  <!-- BACKGROUND IMAGE -->
+  <!-- BACKGROUND IMAGE (PALING BAWAH) -->
   <div id="bg-layer"></div>
-
-  <!-- START BUTTON -->
-  <button id="startBtn">START</button>
 
   <!-- FIREWORKS -->
   <div id="jsi-fireworks-container"></div>
@@ -27,12 +24,15 @@
     <span id="typing-text"></span>
   </div>
 
+  <!-- START BUTTON (PALING ATAS) -->
+  <button id="startBtn">START</button>
+
   <!-- AUDIO -->
-  <audio id="backsound" preload="auto" loop>
+  <audio id="backsound" preload="auto" loop playsinline>
     <source src="backsound.mp3" type="audio/mpeg">
   </audio>
 
-  <!-- MAIN JS -->
+  <!-- MAIN JS (PALING AKHIR) -->
   <script src="fireworks.js"></script>
 
 </body>
